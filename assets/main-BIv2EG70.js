@@ -4416,7 +4416,7 @@ vec3 paint(){
   } else if(r==3){
     c=cKit; gRough=.9; c*=.88+.12*smoothstep(-.3,.3,sin(p.y*820.)*smoothstep(.0014,.0006,px)); c=mix(c,cKit2,bx(.428,.440,.0008,p.y)+bx(.448,.460,.0008,p.y)); c*=mix(1.,.86,step(p.y,.2)*step(0.,sin(p.y*300.)));
   } else if(r==4){
-    vec3 f=vec3(X-.1,p.y-.08,p.z); c=cBoot; gRough=.34; gGloss=1.; float sw=f.y+.03-.55*(f.z-.01)*(f.z>.0?.35:1.); c=mix(c,cTrim,bx(-.004,.010,.0008,sw)*bx(-.05,.105,.002,f.z)*step(.018,abs(f.x)));
+    vec3 f=vec3(X-.1,p.y-.08,p.z); c=cBoot; gRough=.34; gGloss=1.; c=mix(c,cTrim,max(bx(-.2,-.062,.001,f.z),bx(-.052,-.046,.0008,f.y)));
     float tong=step(abs(f.x),.0165)*bx(.018,.098,.001,f.z)*step(-.03,f.y); c=mix(c,cBoot*.55,tong); c=mix(c,vec3(.92),tong*step(.45,sin(f.z*560.+abs(f.x)*60.))*step(abs(f.x),.0145));
     c=mix(c,cBoot*.4,bx(-.09,-.055,.0,f.z)*0.); c=mix(c,vec3(.035),step(f.y,-.0585)); c=mix(c,cTrim,step(f.y,-.0695)); if(f.y>.044) c=cBoot*.6;
   } else if(r==5){

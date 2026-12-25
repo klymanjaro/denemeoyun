@@ -7,8 +7,10 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <title>Doksan — Penaltı</title>
-  <script type="module" crossorigin src="./assets/index-CYFcivte.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-JLNboL-d.css">
+  <script type="module" crossorigin src="./assets/index-DJ2Kxmyf.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
+  <link rel="modulepreload" crossorigin href="./assets/save-BYNQWdZ4.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DqXZfoo8.css">
 </head>
 <body>
   <div id="app">
@@ -61,7 +63,7 @@
       </div>
       <header id="mnKim" class="mn-k hidden"><canvas id="mnForma"></canvas><div><b id="mnAd"></b><span id="mnKulup"></span></div><em id="mnPara"></em><button id="mnAyar" class="yuv" aria-label="Ayarlar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.300"/><circle cx="9" cy="17" r="2.300"/></svg></button></header>
       <div class="mn-iz"><button id="macBtn" class="mac-btn"><i class="g g-tunel"></i><span class="mac-f"><canvas id="macBiz"></canvas><canvas id="macRak"></canvas></span><em id="macTag"></em><strong id="macAlt"></strong><span id="macUst"></span><span id="macGor" class="hz-g hidden"></span><b id="macBas">MAÇA ÇIK</b></button><button id="mnHaber" class="hidden"></button><div id="mnKutu" class="kapilar hidden"></div></div>
-      <div class="menu-row"><button id="haritaBtn">Nerede ne var?</button><button id="serbestBtn">Serbest oyun</button><button id="serefBtn">Şeref duvarı</button><button id="soundBtn">Ses: Açık</button><button id="helpBtn">Yardım</button></div>
+      <div class="menu-row"><button id="oyunlarBtn">Oyunlarım</button><button id="haritaBtn">Nerede ne var?</button><button id="serbestBtn">Serbest oyun</button><button id="serefBtn">Şeref duvarı</button><button id="soundBtn">Ses: Açık</button><button id="helpBtn">Yardım</button><button id="hakBtn">Hakkında</button></div>
     </div>
     <!-- Serbest oyun -->
     <div id="serbest" class="screen hidden dim ust duz"><i class="g kp g-doksan"></i><h2>Serbest oyun</h2>
@@ -87,8 +89,14 @@
         <div class="yr"><svg viewBox="0 0 120 80" aria-hidden="true"><path class="ct" d="M14 34H106"/><circle class="rk" cx="36" cy="34" r="6"/><circle class="rk" cx="100" cy="34" r="6"/><path class="yl" pathLength="1" d="M60 62L78 16"/><circle class="pr" r="8" style="offset-path:path('M60 62L78 16')"/></svg><b>Arkaya koşu</b><small>Pas ayaktan çıkınca açık aralığa.</small></div>
         <div class="yr"><svg viewBox="0 0 120 80" aria-hidden="true"><path class="ks" d="M28 24V10H92V24"/><circle class="rk" cx="78" cy="22" r="6"/><path class="yl" pathLength="1" d="M42 62L84 62"/><circle class="pr" r="8" style="offset-path:path('M42 62L84 62')"/></svg><b>Göz çalımı</b><small>Önce yana bak, sonra öbür köşeye vur.</small></div>
       </div>
-      <button id="helpHoca" class="btn ghost">Mahalle hocasını dinle</button><button id="helpBack" class="btn primary">Anladım</button>
+      <button id="helpHoca" class="btn ghost">Mahalle hocasını dinle</button><button id="helpHak" class="btn ghost">Hakkında ve gizlilik</button><button id="helpBack" class="btn primary">Anladım</button>
     </div>
+
+    <!-- Oyunlarım: kaydet, aç, yeni oyun -->
+    <div id="oyunlar" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><h2>Oyunlarım</h2><div id="kytSimdi" class="kyt-l"></div><p id="kytNot" class="kyt-b"></p><button id="kytKaydet" class="btn primary big">OYUNU KAYDET</button><h3>Kayıtlı oyunlar</h3><div id="kytListe" class="kyt-l"></div><button id="kytYeni" class="btn ghost">Yeni oyun</button><button id="kytGeri" class="btn ghost">Geri</button></div>
+
+    <!-- Hakkında, gizlilik, lisanslar -->
+    <div id="hakkinda" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><h2>Hakkında</h2><div id="hakIc" class="pn-i"></div><button id="hakLis" class="btn ghost">Lisans metinleri</button><button id="hakSil" class="btn ghost">Verilerimi sil</button><button id="hakGeri" class="btn primary">Geri</button></div>
 
     <!-- Lig -->
     <div id="lig" class="screen hidden ust"><i class="g kp g-lig"></i><h2>Lig</h2><div class="lg-iz">
@@ -127,7 +135,7 @@
     <!-- Soyunma odası -->
     <div id="oda" class="screen hidden canli"><div class="ss-u"><div><span id="odUst"></span><h2 id="odBas"></h2></div></div>
       <div class="ss-p"><div id="odDurak" class="od-d hidden"></div><button id="odDolap" class="od-h"></button><div id="odKisi" class="od-k"></div><div id="odYer" class="od-y"></div><button id="odLig" class="btn primary big">LİGE GEÇ</button></div></div>
-    <div id="dolap" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><span id="dlUst" class="lbl">DOLABIN</span><h2 id="dlAd"></h2><p id="dlKisa" class="note"></p><div id="dlYol" class="dl-y"></div><div id="dlSayi" class="sr-s"></div><button id="dlGeri" class="btn primary big">ODAYA DÖN</button><button id="dlGorun" class="btn ghost">Görünüşümü değiştir</button><button id="dlDegis" class="btn ghost"></button><canvas id="dlImza" class="hidden" aria-label="İmzan"></canvas><button id="dlDiger" class="btn ghost"></button><button id="dlYeni" class="btn ghost hidden"></button></div>
+    <div id="dolap" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><span id="dlUst" class="lbl">DOLABIN</span><h2 id="dlAd"></h2><p id="dlKisa" class="note"></p><div id="dlYol" class="dl-y"></div><div id="dlSayi" class="sr-s"></div><button id="dlGeri" class="btn primary big">ODAYA DÖN</button><button id="dlGorun" class="btn ghost">Görünüşümü değiştir</button><button id="dlDegis" class="btn ghost"></button><canvas id="dlImza" class="hidden" aria-label="İmzan"></canvas><button id="dlOyunlar" class="btn ghost">Kaydet, aç, yeni oyun</button></div>
     <!-- Transfer -->
     <div id="firsat" class="screen hidden"><canvas id="frForma"></canvas><div class="fr-y"><span id="frTag"></span><p id="frSoz"></p><h2 id="frAd"></h2><div id="frBilgi"></div><button id="frGit" class="btn primary big">TEKLİFE BAK</button></div></div>
     <div id="transfer" class="screen hidden dim ust"><i class="g kp g-transfer"></i><span id="trUst" class="lbl"></span><h2 id="trAd"></h2><p id="trNot" class="note"></p><div id="trListe" class="yet-l"></div><button id="trGeri" class="btn ghost">Lige dön</button></div>

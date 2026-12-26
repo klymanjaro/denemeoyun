@@ -1,0 +1,1 @@
+export{r as hazirla}from"./yerel-Bod2Feyi.js";

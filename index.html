@@ -7,10 +7,10 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <title>Doksan — Penaltı</title>
-  <script type="module" crossorigin src="./assets/index-BAaZuq7P.js"></script>
+  <script type="module" crossorigin src="./assets/index-BiWk9QNt.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-  <link rel="modulepreload" crossorigin href="./assets/save-BwTKkkjV.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-Buekvt-I.css">
+  <link rel="modulepreload" crossorigin href="./assets/save-BJKdTdVO.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BJiAPIEI.css">
 </head>
 <body>
   <div id="app">
@@ -63,7 +63,7 @@
       </div>
       <header id="mnKim" class="mn-k hidden"><canvas id="mnForma"></canvas><div><b id="mnAd"></b><span id="mnKulup"></span></div><em id="mnPara"></em><button id="mnAyar" class="yuv" aria-label="Ayarlar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.300"/><circle cx="9" cy="17" r="2.300"/></svg></button></header>
       <div class="mn-iz"><button id="macBtn" class="mac-btn"><i class="g g-tunel"></i><span class="mac-f"><canvas id="macBiz"></canvas><canvas id="macRak"></canvas></span><em id="macTag"></em><strong id="macAlt"></strong><span id="macUst"></span><span id="macGor" class="hz-g hidden"></span><b id="macBas">MAÇA ÇIK</b></button><button id="mnHaber" class="hidden"></button><div id="mnKutu" class="kapilar hidden"></div></div>
-      <div class="menu-row"><button id="oyunlarBtn">Oyunlarım</button><button id="haritaBtn">Nerede ne var?</button><button id="serbestBtn">Serbest oyun</button><button id="serefBtn">Şeref duvarı</button><button id="soundBtn">Ses: Açık</button><button id="muzikBtn">Müzik: Açık</button><button id="ipucuBtn">İpuçları: Açık</button><button id="helpBtn">Yardım</button><button id="hakBtn">Hakkında</button></div>
+      <div class="menu-row"><button id="oyunlarBtn">Oyunlarım</button><button id="haritaBtn">Nerede ne var?</button><button id="serbestBtn">Serbest oyun</button><button id="serefBtn">Şeref duvarı</button><button id="soundBtn">Ses: Açık</button><button id="muzikBtn">Müzik: Açık</button><button id="ipucuBtn">İpuçları: Açık</button><button id="zorBtn">Zorluk: Normal</button><button id="helpBtn">Yardım</button><button id="hakBtn">Hakkında</button></div>
     </div>
     <!-- Serbest oyun -->
     <div id="serbest" class="screen hidden dim ust duz"><i class="g kp g-doksan"></i><h2>Serbest oyun</h2>
@@ -93,7 +93,7 @@
     </div>
 
     <!-- Oyunlarım: kaydet, aç, yeni oyun -->
-    <div id="oyunlar" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><h2>Oyunlarım</h2><div id="kytSimdi" class="kyt-l"></div><p id="kytNot" class="kyt-b"></p><button id="kytKaydet" class="btn primary big">OYUNU KAYDET</button><h3>Kayıtlı oyunlar</h3><div id="kytListe" class="kyt-l"></div><button id="kytYeni" class="btn ghost">Yeni oyun</button><button id="kytGeri" class="btn ghost">Geri</button></div>
+    <div id="oyunlar" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><h2>Oyunlarım</h2><div id="kytSimdi" class="kyt-l"></div><p id="kytNot" class="kyt-b"></p><button id="kytKaydet" class="btn primary big">OYUNU KAYDET</button><h3>Kayıtlı oyunlar</h3><div id="kytListe" class="kyt-l"></div><div class="kyt-f"><button id="kytDis" class="btn ghost">Dosyaya yedekle</button><button id="kytIc" class="btn ghost">Yedeği aç</button><input id="kytDosya" type="file" accept=".json,application/json" hidden></div><button id="kytYeni" class="btn ghost">Yeni oyun</button><button id="kytGeri" class="btn ghost">Geri</button></div>
 
     <!-- Hakkında, gizlilik, lisanslar -->
     <div id="hakkinda" class="screen hidden dim ust duz"><i class="g kp g-oda"></i><h2>Hakkında</h2><div id="hakIc" class="pn-i"></div><button id="hakLis" class="btn ghost">Lisans metinleri</button><button id="hakSil" class="btn ghost">Verilerimi sil</button><button id="hakGeri" class="btn primary">Geri</button></div>
@@ -131,7 +131,7 @@
     <!-- Bilgi kartı: maça çıkarken, tek dokunuşla geçilir -->
     <div id="bilgi" class="screen hidden"><div id="blKart"><span class="lbl">NURİ ABİ</span><h2 id="blBas"></h2><p id="blSay"></p><p id="blUyar"></p><button id="blTamam" class="btn primary big">ANLADIM</button></div></div>
     <!-- Yeni hareket: lig atlayınca bir kez -->
-    <div id="hareket" class="screen hidden dim ust duz"><i class="g kp g-calim"></i><span class="lbl">YENİ HAREKET</span><h2>Çalım</h2><p class="ac-y">Rakip ayağını uzattığı an öbür yana kaydır, yanından geç.</p><button id="hrDene" class="btn primary big">DENE</button><button id="hrSonra" class="btn ghost">Sonra denerim</button></div>
+    <div id="hareket" class="screen hidden dim ust duz"><i class="g kp g-calim"></i><span class="lbl">YENİ HAREKET</span><h2>Çalım</h2><div id="hrCiz" class="yr"></div><p class="ac-y"></p><button id="hrDene" class="btn primary big">DENE</button><button id="hrSonra" class="btn ghost">Sonra denerim</button></div>
     <!-- Soyunma odası -->
     <div id="oda" class="screen hidden canli"><div class="ss-u"><div><span id="odUst"></span><h2 id="odBas"></h2></div></div>
       <div class="ss-p"><div id="odDurak" class="od-d hidden"></div><button id="odDolap" class="od-h"></button><div id="odKisi" class="od-k"></div><div id="odYer" class="od-y"></div><button id="odLig" class="btn primary big">LİGE GEÇ</button></div></div>
@@ -147,13 +147,15 @@
     <!-- Devre arası -->
     <div id="half" class="screen hidden alt"><span class="lbl">DEVRE ARASI</span><div class="over-score" id="halfScore"></div><p id="halfSay" class="note"></p><div id="halfNe" class="half-ne"></div><p id="halfGor" class="hidden"></p><button id="halfGo" class="btn primary big">İKİNCİ YARI</button></div>
     <!-- Sıralama kartı -->
+    <button id="macKart" class="hidden"><i></i><b id="mkBas"></b><span id="mkAlt"></span></button>
     <div id="siraKart" class="screen hidden"><span id="skUst" class="lbl"></span><h2 id="skBas"></h2><div id="skIc"></div><i id="skSure"><b></b></i><button id="skPaylas" class="btn primary big">PAYLAŞ</button><button id="skGec" class="btn ghost">Devam</button></div>
     <!-- Maç sonu -->
     <div id="mover" class="screen hidden dim"><i class="g kp g-kulup"></i>
       <div class="ms-u"><h2 id="mHead"></h2><div class="ms-s"><canvas id="mfBiz"></canvas><div class="over-score" id="mScore"></div><canvas id="mfRak"></canvas></div><span id="mTeams" class="lbl"></span></div><p id="mBant" class="bant hidden"></p>
-      <div class="over-grid uc"><div><span class="lbl">Golün</span><span id="mGoals" class="val"></span></div><div><span class="lbl">Notun</span><span id="mRating" class="val"></span></div><div><span class="lbl">Sıran</span><span id="mRec" class="val"></span></div></div>
-      <div id="mUn" class="hidden"></div><p id="mBil" class="hidden"></p><div id="mOlay" class="hidden"></div><div id="mDuel" class="hidden"></div><div id="mRadar" class="hidden"></div><div id="mSoz" class="soz-k hidden"></div><div id="mBars" class="bars"></div><p id="mGel" class="note"></p><p id="mPara" class="note"></p>
+      <div class="over-grid uc"><div><span class="lbl">Golün</span><span id="mGoals" class="val"></span></div><div><span class="lbl">Notun</span><span id="mRating" class="val"></span></div><div><span class="lbl">Kazancın</span><span id="mRec" class="val"></span></div></div>
+      <p id="mBil" class="hidden"></p><div id="mBir"></div><p id="mYarin"></p>
       <button id="mGol" class="gol-k yan hidden"></button>
+      <details id="mDetay"><summary>Maçın ayrıntıları</summary><div class="md-i"><div id="mSoz" class="soz-k hidden"></div><div id="mOlay" class="hidden"></div><div id="mRadar" class="hidden"></div><div id="mDuel" class="hidden"></div><div id="mUn" class="hidden"></div><div id="mBars" class="bars"></div><p id="mGel" class="note"></p><p id="mPara" class="note"></p></div></details>
       <button id="macAgain" class="btn primary big altta">DEVAM</button><button id="macMenu" class="btn ghost">Ana ekran</button>
     </div>
 

@@ -1,0 +1,1 @@
+export{t as adla}from"./defter-Kidd8XOV.js";
